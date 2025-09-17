@@ -1,0 +1,5 @@
+print('Behruz')
+print(2013+2014)
+print("Behruz","Aziz","Olma", sep="$")
+print("behruz", end=" ")
+print("salom")
